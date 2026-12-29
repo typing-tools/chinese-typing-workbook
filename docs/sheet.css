@@ -399,3 +399,72 @@ footer {
     break-inside: avoid;
   }
 }
+.share {
+  margin-top: 1.6rem;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.share-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) 176px;
+  gap: 1rem;
+  margin: 0.5rem 0 1rem;
+}
+.share textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #829990;
+  border-radius: 6px;
+  background: white;
+  margin: 0.45rem 0 0.7rem;
+  font: 16px/1.45 ui-monospace, monospace;
+  word-break: break-all;
+  color: var(--ink);
+}
+.share p {
+  padding: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 0.6rem;
+}
+.share button {
+  background: var(--wash);
+  color: var(--action);
+  border-color: var(--line);
+}
+.share img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+.reading-guide p {
+  line-height: 1.85;
+}
+@media (max-width: 570px) {
+  .share-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .share img {
+    justify-self: center;
+  }
+}
+@media (max-width: 720px) {
+  .share textarea {
+    min-height: 6.1rem;
+  }
+}
+@media (max-width: 383px) {
+  .share textarea {
+    min-height: 7.6rem;
+  }
+}
+@media print {
+  .share {
+    display: none;
+  }
+}

@@ -6,6 +6,12 @@ Pick one sheet for a skill the learner already recognises. A learner who can say
 
 Print the [workbook](docs/chinese-typing-workbook.pdf) and fold the answer area under the page. Check that a Chinese keyboard is available. The web worksheets also work without a printer. Each one has a local text box that compares the visible model with what the learner types.
 
+## Share with a group
+
+On the website, open **Share this worksheet** near the end of a lesson. Copy its link into your lesson plan or project its QR code. The same blank worksheet opens for everyone. Only the public page address is shared. If you are reviewing the whole set, the contents page has a similar sharing option.
+
+A printed sheet has a different code. It opens the optional timed reading with the passage, input method label, timer and hints set in advance. A learner who only needs the warm-up can ignore that code.
+
 ## In pairs
 
 | Minutes | Typist | Observer |
